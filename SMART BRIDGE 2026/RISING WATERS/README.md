@@ -254,17 +254,8 @@ http://127.0.0.1:5000
 
 ## 👨‍💻 Developer
 
-**Thanmai Nadiminti**
+**Paranji Deepa**
 
 Artificial Intelligence & Machine Learning Internship Project
 
----
 
-## ⭐ Support
-
-If you found this project useful, consider giving the repository a **Star** on GitHub.
-
-It helps others discover the project and supports future improvements.
-=======
-# Fake-news-detection-system-Hussainbee
->>>>>>> 5ba419bc40463ecc4bdf518a6bac615fbb9c922b
